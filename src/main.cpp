@@ -28,7 +28,7 @@ void setup() {
     ui::drawWelcome(tft);
     delay(500);
 
-    switches::init();
+    switches::init(tft, ts);
     ui::drawScanning(tft);
     auto ssids = wifi_helper::scanNetworks();
     ui::drawSSIDList(tft, ssids);
